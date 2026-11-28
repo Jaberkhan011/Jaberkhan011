@@ -15,8 +15,8 @@ I'm passionate about building practical AI systems, exploring Large Language Mod
 ### ⚡ A little about my work
 - Built a **Hybrid RAG Chatbot** using FastAPI, Qwen2.5, and Gemini.
 - Benchmarked **BM25 + Dense Retrieval + Reciprocal Rank Fusion**, achieving 81.9% Recall@10 on the BEIR SciFact benchmark.
-- Developed **TextGuard**, an AI-generated text detection system using traditional ML and transformer models.
-- Built **CrashGuard**, an Android-based accident detection application using CNNs and smartphone IMU sensors.
+- Developed an AI-generated text detection system using traditional ML and transformer models.
+- Built an Android-based accident detection application using CNNs and smartphone IMU sensors.
 
 ### 💡 My Philosophy
 > Build, experiment, measure, improve, and repeat.
